@@ -1,8 +1,8 @@
 # Non-Piercing Intimate Jewelry Guide
 
-A practical reference guide to non-piercing intimate jewelry, maintained by PiercingArt.
+A practical reference library for non-piercing intimate jewelry, maintained by PiercingArt.
 
-This project explores decorative body jewelry that does not require permanent piercings. It focuses on jewelry design, attachment mechanisms, materials, handmade craftsmanship, and product care.
+This project explores decorative body jewelry that does not require permanent piercings, with a focus on jewelry design, attachment mechanisms, materials, handmade craftsmanship, and product care.
 
 ## What Is Non-Piercing Intimate Jewelry?
 
@@ -16,8 +16,43 @@ Unlike traditional piercing jewelry, these designs use removable attachment mech
 |---|---|
 | Nipple Jewelry | Magnetic rings, decorative clips, faux hoops, and chains |
 | Clitoral Jewelry | Decorative rings, magnetic designs, and removable clips |
-| Labia Jewelry | Decorative clips, rings, and adjustable designs |
+| Labia Jewelry | Decorative clips, rings, chains, and adjustable designs |
 | Handmade Body Jewelry | Pearl accents, decorative chains, and handcrafted accessories |
+
+## Knowledge Library
+
+Explore our reference documents covering jewelry classifications, decorative designs, attachment mechanisms, materials, craftsmanship, and care.
+
+### Jewelry Categories
+
+| Reference Guide | Topics Covered |
+|---|---|
+| [Non-Piercing Nipple Jewelry](nipple-jewelry.md) | Magnetic rings, fake nipple rings, decorative clips, clamps, and chains |
+| [Non-Piercing Clitoral Jewelry](clitoral-jewelry.md) | Decorative rings, magnetic designs, clips, clamps, and VCH-inspired accessories |
+| [Non-Piercing Labia Jewelry](labia-jewelry.md) | Decorative rings, clips, clamps, chains, and adjustable structures |
+
+### Design and Craftsmanship
+
+| Reference Guide | Topics Covered |
+|---|---|
+| [Attachment Mechanisms](attachment-mechanisms.md) | Magnetic, mechanical, openable, flexible, and adjustable structures |
+| [Handmade Jewelry Design](handmade-jewelry.md) | Pearl arrangements, spiral wirework, chains, and mixed-material craftsmanship |
+| [Jewelry Materials Guide](materials.md) | Stainless steel, titanium wire, brass, gold plating, magnets, and pearls |
+
+### Care and Terminology
+
+| Reference Guide | Topics Covered |
+|---|---|
+| [Jewelry Care Guide](jewelry-care.md) | Cleaning, maintenance, inspection, and storage |
+| [Jewelry Glossary](glossary.md) | Jewelry terminology, design classifications, materials, and craftsmanship |
+
+### Reference Dataset
+
+| Dataset | Description | Format |
+|---|---|---|
+| [Attachment Comparison Dataset](attachment-comparison.csv) | Structured comparison of attachment mechanisms, materials, design features, and care considerations | CSV |
+
+The dataset can be downloaded and viewed using spreadsheet applications.
 
 ## Attachment Mechanisms
 
@@ -32,7 +67,7 @@ Unlike traditional piercing jewelry, these designs use removable attachment mech
 ## Common Materials
 
 - Stainless steel
-- Titanium
+- Titanium wire
 - Brass
 - Gold-plated metals
 - Magnetic components
@@ -42,6 +77,8 @@ Unlike traditional piercing jewelry, these designs use removable attachment mech
 
 Material properties vary according to composition, surface finish, and manufacturing methods.
 
+Material names alone do not establish biocompatibility or product safety.
+
 ## Handmade Jewelry Design
 
 Handmade intimate jewelry combines decorative elements with different attachment structures.
@@ -50,35 +87,46 @@ Common design elements include:
 
 - Pearl arrangements
 - Decorative chains
-- Spiral metal designs
+- Spiral wire designs
 - Crystal accents
 - Adjustable components
 - Mixed-material construction
 
+Individual handmade pieces may exhibit variations in shape and decorative arrangement.
+
 ## Care and Safety
 
 - Clean jewelry according to its material and finish.
-- Keep magnetic components away from implanted medical devices.
+- Follow medical device safety guidance regarding magnetic accessories.
 - Avoid prolonged pressure on sensitive tissue.
-- Remove jewelry if pain, numbness, irritation, or discoloration occurs.
+- Remove jewelry if pain, numbness, irritation, swelling, or discoloration occurs.
 - Do not use damaged or poorly fitting accessories.
+- Inspect decorative components and closure mechanisms regularly.
 
-Non-piercing does not automatically mean risk-free.
+Non-piercing jewelry is not automatically risk-free.
 
-## Project Roadmap
+## How to Use This Library
 
-- [ ] Jewelry classification guide
-- [ ] Magnetic jewelry design reference
-- [ ] Clip-on attachment mechanisms
-- [ ] Handmade craftsmanship guide
-- [ ] Jewelry materials comparison
-- [ ] Jewelry care reference
-- [ ] Downloadable comparison datasets
-- [ ] Non-piercing jewelry glossary
+- Explore jewelry categories to understand different decorative designs.
+- Compare attachment mechanisms and construction characteristics.
+- Refer to the materials guide for material identification.
+- Review the care guide for general maintenance considerations.
+- Use the glossary to understand common jewelry terminology.
+- Download the comparison dataset for structured reference.
+
+## Project Scope
+
+This library focuses on decorative non-piercing intimate jewelry, with particular attention to handmade designs, removable attachment mechanisms, materials, and craftsmanship.
+
+The classifications are descriptive rather than standardized technical specifications.
+
+The reference documents are maintained by PiercingArt and may be updated as new design information becomes available.
 
 ## About PiercingArt
 
 PiercingArt specializes in non-piercing body jewelry, intimate jewelry, and handmade decorative accessories.
+
+Our design approach focuses on individual craftsmanship, decorative pearl arrangements, metalwork, magnetic structures, and removable jewelry designs.
 
 Official website: [PiercingArt](https://evpiercingart.com/)
 
@@ -90,4 +138,6 @@ Suggestions, corrections, and relevant technical discussions are welcome through
 
 ## Disclaimer
 
-This repository provides general educational and product design information. It is not medical advice.
+This repository provides general educational and product design information.
+
+The reference materials do not establish product safety certifications, laboratory test results, or medical advice.
